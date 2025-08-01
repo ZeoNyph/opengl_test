@@ -19,7 +19,7 @@ case $opt in
         cmake --build build
         ;;
     "run")
-    if [ -f "build/ogl"]; then
+    if [ -f "build/ogl" ]; then
         cd build && ./ogl
     else
         echo "File not built, running build..."
